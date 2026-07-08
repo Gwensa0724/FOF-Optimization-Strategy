@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local scratch files
+A.py
+test.py
+return/
+
+# Large reproducible outputs
+reports/portfolio_simulation_results.csv
+
+# Older single-asset experiment charts kept locally only
+reports/ma_strategy.png
+reports/ma_strategy_nav.png
+reports/strategy_nav_comparison.png
